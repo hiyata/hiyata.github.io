@@ -1,6 +1,39 @@
 {
-  "generated_at": "2026-11-29T20:34:39+00:00",
+  "generated_at": "2026-11-30T08:28:03+00:00",
   "items": [
+    {
+      "title": "Minimal Absent Words Ten Years Later: Old Computers, New Algorithms, and a Frontier Large Language Model",
+      "link": "http://arxiv.org/abs/2611.35294v1",
+      "date": "2026-11-25T22:57:02Z",
+      "authors": [
+        "Nicolas Innocenti"
+      ],
+      "summary": "We designed a new algorithm for computing the minimal absent words (MAWs) of genomes with a large language model, Claude, and the result outperforms every published program we could obtain and run by one to two orders..."
+    },
+    {
+      "title": "Generative reasoning emulating expert curation moves protein functional annotation beyond pattern matching at scale",
+      "link": "http://arxiv.org/abs/2611.35048v1",
+      "date": "2026-11-25T14:19:08Z",
+      "authors": [
+        "Yumou Liu",
+        "Lingdong Shen",
+        "Yujun Wu",
+        "Tongyue Xu",
+        "Jinhang Xu",
+        "Chenkai Pan",
+        "Qi Liu",
+        "Jiabao Pan",
+        "Yijie Zhang",
+        "Jingxuan Wei",
+        "Siyuan Li",
+        "Jintao Chen",
+        "Xuanhe Zhou",
+        "Conghui He",
+        "Jinren Ni",
+        "Cheng Tan"
+      ],
+      "summary": "Protein functional annotation remains a bottleneck despite rapid advances in genomic sequencing and structure prediction. Expert curators integrate heterogeneous computational evidence and resolve biological conflicts,..."
+    },
     {
       "title": "RHOPE: LLM-Augmented Adaptive Experimental Design with Complex Contextual Information",
       "link": "http://arxiv.org/abs/2611.33767v1",
@@ -77,25 +110,6 @@
         "Eric Nalisnick"
       ],
       "summary": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enables reliable discovery. How can we trace the scientific discovery capacity of LLMs to their training..."
-    },
-    {
-      "title": "Coherence by Construction: Synthesizing CTI Knowledge Graphs and the Formal Limits of Coherence Validation",
-      "link": "http://arxiv.org/abs/2611.26717v1",
-      "date": "2026-11-19T19:15:33Z",
-      "authors": [
-        "Tanzimul Alam Fahim",
-        "Mohammad Arif Hossain"
-      ],
-      "summary": "Synthesizing relational training data such as knowledge graphs with a large language model typically emits structured objects one at a time, which keeps each object valid but leaves the relationships between them..."
-    },
-    {
-      "title": "Self-Replicating Language Models",
-      "link": "http://arxiv.org/abs/2611.25839v1",
-      "date": "2026-11-19T09:55:02Z",
-      "authors": [
-        "Arend Hintze"
-      ],
-      "summary": "Whether large language models (LLMs) and LLM-based agents are a form of life is a scientifically interesting question. Under the Darwinian definition of life, it is also a practical one, because a system capable of..."
     }
   ]
 }
