@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-01T02:12:11+00:00",
+  "generated_at": "2026-12-03T07:28:17+00:00",
   "items": [
+    {
+      "title": "Understanding the Evolution of Quantum Circuits via Agentic Systems",
+      "link": "http://arxiv.org/abs/2612.02678v1",
+      "date": "2026-12-01T19:54:50Z",
+      "authors": [
+        "Devroop Kar",
+        "Travis Desell"
+      ],
+      "summary": "Evolutionary quantum architecture search can discover parameterized quantum circuits that outperform hand-designed templates, yet the search process itself remains largely opaque. A single run of EXAQC (Evolutionary..."
+    },
     {
       "title": "Minimal Absent Words Ten Years Later: Old Computers, New Algorithms, and a Frontier Large Language Model",
       "link": "http://arxiv.org/abs/2611.35294v1",
@@ -43,24 +53,6 @@
         "Bo Li"
       ],
       "summary": "Experimental design allocates limited measurement effort across candidate treatments to learn their expected outcomes. Adaptive designs refine allocations as evidence accumulates, improving estimation and treatment..."
-    },
-    {
-      "title": "Large Language Model Agents for Evidence Based Genetic Disease Severity Classification",
-      "link": "http://arxiv.org/abs/2609.19569v3",
-      "date": "2026-09-17T01:56:38Z",
-      "authors": [
-        "Tohid Ghasemnejad",
-        "Ahmadreza Argha",
-        "Mark Grosser",
-        "John Wang",
-        "Min Yang",
-        "Thantrira Porntaveetus",
-        "Tony Roscioli",
-        "Nigel H. Lovell",
-        "Mahmoud Aarabi",
-        "Hamid Alinejad-Rokny"
-      ],
-      "summary": "Disease severity classification for genetic conditions is subjective and labor-intensive, creating bottlenecks in genomic screening, where commercial panels vary widely in size and overlap. We developed an autonomous AI..."
     },
     {
       "title": "Genome-to-Image Translation: Reconstructing Escherichia coli Morphology from Genomic Sequences",
