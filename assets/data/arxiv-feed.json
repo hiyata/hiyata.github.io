@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-06T20:34:35+00:00",
+  "generated_at": "2026-12-07T08:19:19+00:00",
   "items": [
+    {
+      "title": "Scale-Resolved Diagnostics Reveal the Operational Boundaries of Plant Genomic Language Models",
+      "link": "http://arxiv.org/abs/2612.07703v1",
+      "date": "2026-12-04T15:52:37Z",
+      "authors": [
+        "Dasol Kim",
+        "Yoon Kyung Lee",
+        "Hee-Jong Koh",
+        "Tae In Ahn"
+      ],
+      "summary": "Genomic language models (gLMs) capture conservation and sequence grammar and are proposed for crop breeding, but whether their scores reach molecular consequences or complex traits is largely untested in breeding-scale..."
+    },
+    {
+      "title": "Embedding Metagenomes via Parameter-Efficient Fine-Tuning",
+      "link": "http://arxiv.org/abs/2612.07352v1",
+      "date": "2026-12-04T11:53:01Z",
+      "authors": [
+        "Theo Karaboghossian",
+        "Yann Chevaleyre",
+        "Kaiyuan Gong",
+        "Jean-Daniel Zucker"
+      ],
+      "summary": "Predicting clinical conditions from metagenomes typically relies on heuristic pipelines that reconstruct species-level abundance tables from raw reads against DNA reference databases, discarding signal from organisms..."
+    },
     {
       "title": "Understanding the Evolution of Quantum Circuits via Agentic Systems",
       "link": "http://arxiv.org/abs/2612.02678v1",
@@ -76,32 +100,6 @@
         "Haozhe Hu"
       ],
       "summary": "The domain of genomic language models (gLMs) has advanced rapidly, with models pretrained on diverse multi-species genomic corpora demonstrating their remarkable capabilities. While the effect of simple nucleotide-level..."
-    },
-    {
-      "title": "BQDNA: Multi-Head Binary Spherical Quantization for Genomic Sequence Modeling",
-      "link": "http://arxiv.org/abs/2611.29395v1",
-      "date": "2026-11-22T11:12:24Z",
-      "authors": [
-        "Xudong Wang",
-        "Siwei Cheng",
-        "Haozhe Hu"
-      ],
-      "summary": "Decoding biological information from long, repetitive DNA remains challenging. Genomic language models (gLMs) often follow the conventional language-model pretrain-and-adapt paradigm. However, the lack of inherent..."
-    },
-    {
-      "title": "Tracing the Scientific Discovery Capacity of LLMs to Their Training Data",
-      "link": "http://arxiv.org/abs/2611.03617v2",
-      "date": "2026-11-02T18:50:54Z",
-      "authors": [
-        "Arda Uzunoglu",
-        "Mahler Revsine",
-        "Michael Schatz",
-        "Benjamin Van Durme",
-        "Mehrdad Farajtabar",
-        "Daniel Khashabi",
-        "Eric Nalisnick"
-      ],
-      "summary": "Large language models (LLMs) show growing promise for scientific discovery, yet basic questions remain about what enables reliable discovery. How can we trace the scientific discovery capacity of LLMs to their training..."
     }
   ]
 }
