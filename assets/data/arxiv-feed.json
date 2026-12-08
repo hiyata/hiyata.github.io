@@ -1,6 +1,53 @@
 {
-  "generated_at": "2026-12-08T02:03:43+00:00",
+  "generated_at": "2026-12-08T18:32:37+00:00",
   "items": [
+    {
+      "title": "BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine",
+      "link": "http://arxiv.org/abs/2612.10515v1",
+      "date": "2026-12-07T07:33:59Z",
+      "authors": [
+        "Alejandro Lozano",
+        "Jeya Maria Jose Valanarasu",
+        "Peniel Argaw",
+        "Timothy Ossowski",
+        "Cliff Wong",
+        "Naoto Usuyama",
+        "Maximilian Rokuss",
+        "Ryan D'Cunha",
+        "Akira Nishii",
+        "Brian Piening",
+        "Tristan Naumann",
+        "Serena Yeung-Levy",
+        "Carlo Bifulco",
+        "Hoifung Poon"
+      ],
+      "summary": "In this paper, we present BiomedEureka, a self-improving agentic AI framework that aims to turn population-scale real-world patient data from passive observations into an active discovery engine. The key idea is to..."
+    },
+    {
+      "title": "NucEngram: Conditional n-gram Memory for DNA Language Models",
+      "link": "http://arxiv.org/abs/2612.08990v1",
+      "date": "2026-12-05T15:50:51Z",
+      "authors": [
+        "Ke Ding",
+        "Brian Parker",
+        "Jiayu Wen"
+      ],
+      "summary": "Genomic language models add capacity by adding dense computation at every nucleotide, yet much of what they must learn, such as transcription-factor motifs, splice signals and CpG-associated patterns, consists of short..."
+    },
+    {
+      "title": "What do we need to build explainable AI systems for the medical domain?",
+      "link": "http://arxiv.org/abs/1712.09923v2",
+      "date": "2017-12-28T16:46:05Z",
+      "authors": [
+        "Andreas Holzinger",
+        "Chris Biemann",
+        "Constantinos S. Pattichis",
+        "Douglas B. Kell",
+        "Heimo M\u00fcller",
+        "Carlo Combi"
+      ],
+      "summary": "In 2017 we asked what would be needed to build explainable artificial intelligence (AI) systems for the medical domain, and argued that the answer lies at the intersection of the three data modalities that constitute..."
+    },
     {
       "title": "Scale-Resolved Diagnostics Reveal the Operational Boundaries of Plant Genomic Language Models",
       "link": "http://arxiv.org/abs/2612.07703v1",
@@ -67,39 +114,6 @@
         "Cheng Tan"
       ],
       "summary": "Protein functional annotation remains a bottleneck despite rapid advances in genomic sequencing and structure prediction. Expert curators integrate heterogeneous computational evidence and resolve biological conflicts,..."
-    },
-    {
-      "title": "RHOPE: LLM-Augmented Adaptive Experimental Design with Complex Contextual Information",
-      "link": "http://arxiv.org/abs/2611.33767v1",
-      "date": "2026-11-25T04:30:32Z",
-      "authors": [
-        "Bowen Shi",
-        "Bo Li"
-      ],
-      "summary": "Experimental design allocates limited measurement effort across candidate treatments to learn their expected outcomes. Adaptive designs refine allocations as evidence accumulates, improving estimation and treatment..."
-    },
-    {
-      "title": "Genome-to-Image Translation: Reconstructing Escherichia coli Morphology from Genomic Sequences",
-      "link": "http://arxiv.org/abs/2611.31132v1",
-      "date": "2026-11-23T18:03:48Z",
-      "authors": [
-        "Son T. Huynh",
-        "Thuy T. Le",
-        "Thu H. A. Huynh",
-        "Binh T. Nguyen"
-      ],
-      "summary": "Antimicrobial resistance in Escherichia coli is established in routine practice by culture-based susceptibility testing, which is slow relative to the clinical need for an early treatment decision. Resistance status..."
-    },
-    {
-      "title": "HGDNA: Overlapping k-mer Tokenization for Efficient Autoregressive Genomic Language Models",
-      "link": "http://arxiv.org/abs/2611.29400v1",
-      "date": "2026-11-22T11:16:38Z",
-      "authors": [
-        "Xudong Wang",
-        "Siwei Cheng",
-        "Haozhe Hu"
-      ],
-      "summary": "The domain of genomic language models (gLMs) has advanced rapidly, with models pretrained on diverse multi-species genomic corpora demonstrating their remarkable capabilities. While the effect of simple nucleotide-level..."
     }
   ]
 }
