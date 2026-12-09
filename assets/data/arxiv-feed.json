@@ -1,6 +1,25 @@
 {
-  "generated_at": "2026-12-08T18:32:37+00:00",
+  "generated_at": "2026-12-09T11:28:52+00:00",
   "items": [
+    {
+      "title": "Scaling Genomic Language Modeling with Unified Corpus and Evaluation in Bacteria",
+      "link": "http://arxiv.org/abs/2612.13125v1",
+      "date": "2026-12-08T13:06:24Z",
+      "authors": [
+        "Maciej Wiatrak",
+        "Samuel Horsfield",
+        "Aaron Weimann",
+        "Ramon Vi\u00f1as Torn\u00e9",
+        "Maria Ntemourtsidou",
+        "David Abelson",
+        "Roman Mikhaylenko",
+        "Adam Dinan",
+        "John Lees",
+        "Maria Brbi\u0107",
+        "R. Andres Floto"
+      ],
+      "summary": "Progress in genomic language modeling depends on pretraining resources that are both diverse and comprehensive, as well as benchmarks that evaluate models across biological scales from genes to whole genomes. This need..."
+    },
     {
       "title": "BioMedEureka: Turning Real-World Patient Journeys Into A Self-Improving Biomedical Discovery Engine",
       "link": "http://arxiv.org/abs/2612.10515v1",
@@ -90,30 +109,6 @@
         "Nicolas Innocenti"
       ],
       "summary": "We designed a new algorithm for computing the minimal absent words (MAWs) of genomes with a large language model, Claude, and the result outperforms every published program we could obtain and run by one to two orders..."
-    },
-    {
-      "title": "Generative reasoning emulating expert curation moves protein functional annotation beyond pattern matching at scale",
-      "link": "http://arxiv.org/abs/2611.35048v1",
-      "date": "2026-11-25T14:19:08Z",
-      "authors": [
-        "Yumou Liu",
-        "Lingdong Shen",
-        "Yujun Wu",
-        "Tongyue Xu",
-        "Jinhang Xu",
-        "Chenkai Pan",
-        "Qi Liu",
-        "Jiabao Pan",
-        "Yijie Zhang",
-        "Jingxuan Wei",
-        "Siyuan Li",
-        "Jintao Chen",
-        "Xuanhe Zhou",
-        "Conghui He",
-        "Jinren Ni",
-        "Cheng Tan"
-      ],
-      "summary": "Protein functional annotation remains a bottleneck despite rapid advances in genomic sequencing and structure prediction. Expert curators integrate heterogeneous computational evidence and resolve biological conflicts,..."
     }
   ]
 }
