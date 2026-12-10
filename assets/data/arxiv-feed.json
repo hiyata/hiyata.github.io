@@ -1,6 +1,15 @@
 {
-  "generated_at": "2026-12-09T11:28:52+00:00",
+  "generated_at": "2026-12-10T03:08:00+00:00",
   "items": [
+    {
+      "title": "Artificial Intelligence-Assisted Systems Biology Reconstruction of Diabetic Bone Marrow Dysfunction",
+      "link": "http://arxiv.org/abs/2610.13721v2",
+      "date": "2026-10-09T15:19:24Z",
+      "authors": [
+        "Paolo Madeddu"
+      ],
+      "summary": "This study aimed to reconstruct a regulatory network suitable for systems biology analysis of diabetic bone marrow. Three artificial intelligence large language models independently analysed 18 Discovery and 43..."
+    },
     {
       "title": "Scaling Genomic Language Modeling with Unified Corpus and Evaluation in Bacteria",
       "link": "http://arxiv.org/abs/2612.13125v1",
@@ -100,15 +109,6 @@
         "Travis Desell"
       ],
       "summary": "Evolutionary quantum architecture search can discover parameterized quantum circuits that outperform hand-designed templates, yet the search process itself remains largely opaque. A single run of EXAQC (Evolutionary..."
-    },
-    {
-      "title": "Minimal Absent Words Ten Years Later: Old Computers, New Algorithms, and a Frontier Large Language Model",
-      "link": "http://arxiv.org/abs/2611.35294v1",
-      "date": "2026-11-25T22:57:02Z",
-      "authors": [
-        "Nicolas Innocenti"
-      ],
-      "summary": "We designed a new algorithm for computing the minimal absent words (MAWs) of genomes with a large language model, Claude, and the result outperforms every published program we could obtain and run by one to two orders..."
     }
   ]
 }
