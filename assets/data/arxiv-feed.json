@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-10T22:50:32+00:00",
+  "generated_at": "2026-12-11T15:11:27+00:00",
   "items": [
+    {
+      "title": "Task Adaptation Preferentially Improves Shared Regulatory-Effect Prediction in Genomic Language Models",
+      "link": "http://arxiv.org/abs/2612.15732v1",
+      "date": "2026-12-09T19:49:23Z",
+      "authors": [
+        "Nirjhor Datta",
+        "Adnan Arefeen",
+        "Swakkhar Shatabda",
+        "M Sohel Rahman"
+      ],
+      "summary": "Task adaptation often improves genomic language models (gLMs), but aggregate benchmark gains do not reveal which biological predictive capabilities improve. We evaluate DNABERT-2 and NT-100M through a progressively..."
+    },
     {
       "title": "Artificial Intelligence-Assisted Systems Biology Reconstruction of Diabetic Bone Marrow Dysfunction",
       "link": "http://arxiv.org/abs/2610.13721v2",
@@ -99,16 +111,6 @@
         "Jean-Daniel Zucker"
       ],
       "summary": "Predicting clinical conditions from metagenomes typically relies on heuristic pipelines that reconstruct species-level abundance tables from raw reads against DNA reference databases, discarding signal from organisms..."
-    },
-    {
-      "title": "Understanding the Evolution of Quantum Circuits via Agentic Systems",
-      "link": "http://arxiv.org/abs/2612.02678v1",
-      "date": "2026-12-01T19:54:50Z",
-      "authors": [
-        "Devroop Kar",
-        "Travis Desell"
-      ],
-      "summary": "Evolutionary quantum architecture search can discover parameterized quantum circuits that outperform hand-designed templates, yet the search process itself remains largely opaque. A single run of EXAQC (Evolutionary..."
     }
   ]
 }
