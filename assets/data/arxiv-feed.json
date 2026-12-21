@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-20T21:38:55+00:00",
+  "generated_at": "2026-12-21T05:44:23+00:00",
   "items": [
+    {
+      "title": "Contrastive Robustness for Genome Language Models",
+      "link": "http://arxiv.org/abs/2612.29828v1",
+      "date": "2026-12-18T00:41:16Z",
+      "authors": [
+        "Cheng-You Ho",
+        "Hriday Meka"
+      ],
+      "summary": "Genome language models (gLMs) like DNABERT-2 offer promising applications such as identifying whether a DNA sequence encodes an antibiotic-resistance protein. However, these models should be robust to nucleotide-level..."
+    },
     {
       "title": "Task Adaptation Preferentially Improves Shared Regulatory-Effect Prediction in Genomic Language Models",
       "link": "http://arxiv.org/abs/2612.15732v1",
@@ -99,18 +109,6 @@
         "Tae In Ahn"
       ],
       "summary": "Genomic language models (gLMs) capture conservation and sequence grammar and are proposed for crop breeding, but whether their scores reach molecular consequences or complex traits is largely untested in breeding-scale..."
-    },
-    {
-      "title": "Embedding Metagenomes via Parameter-Efficient Fine-Tuning",
-      "link": "http://arxiv.org/abs/2612.07352v1",
-      "date": "2026-12-04T11:53:01Z",
-      "authors": [
-        "Theo Karaboghossian",
-        "Yann Chevaleyre",
-        "Kaiyuan Gong",
-        "Jean-Daniel Zucker"
-      ],
-      "summary": "Predicting clinical conditions from metagenomes typically relies on heuristic pipelines that reconstruct species-level abundance tables from raw reads against DNA reference databases, discarding signal from organisms..."
     }
   ]
 }
