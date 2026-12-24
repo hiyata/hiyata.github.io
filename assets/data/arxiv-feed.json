@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-23T22:59:55+00:00",
+  "generated_at": "2026-12-24T06:10:29+00:00",
   "items": [
+    {
+      "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
+      "link": "http://arxiv.org/abs/2612.38052v1",
+      "date": "2026-12-22T23:27:03Z",
+      "authors": [
+        "Amlan Audri",
+        "Sakib Abrar Hossain",
+        "Md. Shaheenur Islam Sumon",
+        "Maqsud Hossain",
+        "Susu M. Zughaier",
+        "Muhammad E. H. Chowdhury"
+      ],
+      "summary": "Analyzing bacterial genomics data is a challenging task that requires computational expertise, because the analysis tools must be chained and each has its own dependencies and formats. Modern large language model (LLM)..."
+    },
     {
       "title": "Contrastive Robustness for Genome Language Models",
       "link": "http://arxiv.org/abs/2612.29828v1",
@@ -97,18 +111,6 @@
         "Carlo Combi"
       ],
       "summary": "In 2017 we asked what would be needed to build explainable artificial intelligence (AI) systems for the medical domain, and argued that the answer lies at the intersection of the three data modalities that constitute..."
-    },
-    {
-      "title": "Scale-Resolved Diagnostics Reveal the Operational Boundaries of Plant Genomic Language Models",
-      "link": "http://arxiv.org/abs/2612.07703v1",
-      "date": "2026-12-04T15:52:37Z",
-      "authors": [
-        "Dasol Kim",
-        "Yoon Kyung Lee",
-        "Hee-Jong Koh",
-        "Tae In Ahn"
-      ],
-      "summary": "Genomic language models (gLMs) capture conservation and sequence grammar and are proposed for crop breeding, but whether their scores reach molecular consequences or complex traits is largely untested in breeding-scale..."
     }
   ]
 }
