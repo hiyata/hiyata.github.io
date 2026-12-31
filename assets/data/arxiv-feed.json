@@ -1,6 +1,27 @@
 {
-  "generated_at": "2026-12-30T23:34:44+00:00",
+  "generated_at": "2026-12-31T06:27:34+00:00",
   "items": [
+    {
+      "title": "Agentic Authoring of Multiscale and Multiview Visualizations in Genomics",
+      "link": "http://arxiv.org/abs/2606.00370v2",
+      "date": "2026-05-29T21:22:16Z",
+      "authors": [
+        "Astrid van den Brandt",
+        "Kiroong Choe",
+        "Sehi L'Yi",
+        "Devin Lange",
+        "Nezar Abdennur",
+        "Dominik Glodzik",
+        "Mark S. Keller",
+        "Sangmi Sandra Lee",
+        "Lovelace J. Luquette",
+        "Maximillian G. Marin",
+        "Vinayak V. Viswanadham",
+        "Yuwei Zhang",
+        "Nils Gehlenborg"
+      ],
+      "summary": "Genomics analyses often require highly specialized visualizations that users must customize or author from scratch, yet available tools are either limited in customization or demand extensive learning or programming...."
+    },
     {
       "title": "BG-AGT: Natural Language Driven Agentic Orchestration for End to End Bacterial Comparative Genomics",
       "link": "http://arxiv.org/abs/2612.38052v1",
@@ -97,20 +118,6 @@
         "Jiayu Wen"
       ],
       "summary": "Genomic language models add capacity by adding dense computation at every nucleotide, yet much of what they must learn, such as transcription-factor motifs, splice signals and CpG-associated patterns, consists of short..."
-    },
-    {
-      "title": "What do we need to build explainable AI systems for the medical domain?",
-      "link": "http://arxiv.org/abs/1712.09923v2",
-      "date": "2017-12-28T16:46:05Z",
-      "authors": [
-        "Andreas Holzinger",
-        "Chris Biemann",
-        "Constantinos S. Pattichis",
-        "Douglas B. Kell",
-        "Heimo M\u00fcller",
-        "Carlo Combi"
-      ],
-      "summary": "In 2017 we asked what would be needed to build explainable artificial intelligence (AI) systems for the medical domain, and argued that the answer lies at the intersection of the three data modalities that constitute..."
     }
   ]
 }
